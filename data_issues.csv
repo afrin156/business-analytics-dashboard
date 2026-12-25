@@ -1,0 +1,63 @@
+order_id,issue,action
+ORD00637,Duplicate row,Removed
+ORD00684,Duplicate row,Removed
+ORD01034,Duplicate row,Removed
+ORD00191,Duplicate row,Removed
+ORD01084,Duplicate row,Removed
+ORD00284,Duplicate row,Removed
+ORD00818,Duplicate row,Removed
+ORD00315,Duplicate row,Removed
+ORD00538,Duplicate row,Removed
+ORD00665,Duplicate row,Removed
+ORD00240,Duplicate row,Removed
+ORD00136,Duplicate row,Removed
+ORD00014,Invalid quantity,Removed
+ORD00423,Invalid quantity,Removed
+ORD00433,Invalid quantity,Removed
+ORD00437,Invalid quantity,Removed
+ORD00444,Invalid quantity,Removed
+ORD00574,Invalid quantity,Removed
+ORD00580,Invalid quantity,Removed
+ORD00837,Invalid quantity,Removed
+ORD01025,Invalid quantity,Removed
+ORD01117,Invalid quantity,Removed
+ORD00033,Missing region,Set to Unknown
+ORD00172,Missing region,Set to Unknown
+ORD00187,Missing region,Set to Unknown
+ORD00410,Missing region,Set to Unknown
+ORD00605,Missing region,Set to Unknown
+ORD00703,Missing region,Set to Unknown
+ORD00710,Missing region,Set to Unknown
+ORD00765,Missing region,Set to Unknown
+ORD00781,Missing region,Set to Unknown
+ORD00787,Missing region,Set to Unknown
+ORD00933,Missing region,Set to Unknown
+ORD01084,Missing region,Set to Unknown
+ORD01093,Missing region,Set to Unknown
+ORD01110,Missing region,Set to Unknown
+ORD01131,Missing region,Set to Unknown
+ORD00137,Inconsistent region text,Standardised
+ORD00156,Inconsistent region text,Standardised
+ORD00173,Inconsistent region text,Standardised
+ORD00227,Inconsistent region text,Standardised
+ORD00291,Inconsistent region text,Standardised
+ORD00345,Inconsistent region text,Standardised
+ORD00380,Inconsistent region text,Standardised
+ORD00386,Inconsistent region text,Standardised
+ORD00525,Inconsistent region text,Standardised
+ORD00571,Inconsistent region text,Standardised
+ORD00625,Inconsistent region text,Standardised
+ORD00806,Inconsistent region text,Standardised
+ORD00992,Inconsistent region text,Standardised
+ORD01079,Inconsistent region text,Standardised
+ORD01091,Inconsistent region text,Standardised
+ORD00008,Missing unit cost,Estimated from category cost ratio
+ORD00037,Missing unit cost,Estimated from category cost ratio
+ORD00126,Missing unit cost,Estimated from category cost ratio
+ORD00217,Missing unit cost,Estimated from category cost ratio
+ORD00448,Missing unit cost,Estimated from category cost ratio
+ORD00573,Missing unit cost,Estimated from category cost ratio
+ORD00681,Missing unit cost,Estimated from category cost ratio
+ORD00860,Missing unit cost,Estimated from category cost ratio
+ORD00871,Missing unit cost,Estimated from category cost ratio
+ORD00962,Missing unit cost,Estimated from category cost ratio

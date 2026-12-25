@@ -1,0 +1,31 @@
+order_id,order_date,region,category,units,unit_price,unit_cost,discount_pct,revenue,profit,robust_z,reason
+ORD00052,2025-10-27,East,Electronics,141,16186.9,10392.62,5,2168235.26,702875.84,20.53,Unusually high revenue
+ORD00349,2026-09-20,South,Electronics,149,16123.73,12498.29,15,2042070.4,179825.19,19.26,Unusually high revenue
+ORD00761,2025-10-03,South,Electronics,133,15504.99,10055.85,5,1959055.49,621627.44,18.42,Unusually high revenue
+ORD00258,2025-10-07,West,Electronics,134,16135.1,11093.0,10,1945893.06,459431.06,18.29,Unusually high revenue
+ORD00508,2026-08-04,East,Electronics,105,14670.19,10937.72,0,1540369.95,391909.35,14.2,Unusually high revenue
+ORD00830,2026-09-02,North,Electronics,81,14838.22,8991.46,5,1141801.03,413492.77,10.17,Unusually high revenue
+ORD00403,2025-10-13,West,Furniture,145,7406.45,5705.73,10,966541.72,139210.87,16.48,Unusually high revenue
+ORD00186,2026-04-21,North,Furniture,107,7778.46,6110.54,5,790680.46,136852.68,13.23,Unusually high revenue
+ORD00913,2025-11-14,South,Furniture,98,8202.92,6361.24,15,683303.24,59901.72,11.24,Unusually high revenue
+ORD00916,2026-07-17,South,Furniture,82,7636.14,5040.34,5,594855.31,181547.43,9.61,Unusually high revenue
+ORD00110,2026-08-07,East,Clothing,143,1492.88,1114.94,0,213481.84,54045.42,18.91,Unusually high revenue
+ORD00570,2026-06-04,South,Clothing,141,1377.83,953.33,15,165132.93,30713.4,14.32,Unusually high revenue
+ORD00887,2026-04-17,West,Electronics,18,16444.16,12418.07,60,118397.95,-105127.31,-0.16,Loss-making order
+ORD00029,2026-08-05,West,Clothing,86,1516.64,1104.94,10,117387.94,22363.1,9.79,Unusually high revenue
+ORD00182,2025-12-23,West,Electronics,18,16256.38,12472.27,60,117045.94,-107454.92,-0.17,Loss-making order
+ORD00318,2026-08-07,South,Clothing,80,1391.34,986.42,5,105741.84,26828.24,8.68,Unusually high revenue
+ORD00056,2026-03-25,East,Electronics,18,14544.09,8967.7,60,104717.45,-56701.15,-0.29,Loss-making order
+ORD00148,2026-09-25,East,Electronics,15,14793.98,11469.46,60,88763.88,-83278.02,-0.45,Loss-making order
+ORD00826,2026-08-15,East,Electronics,11,14674.52,9917.82,60,64567.89,-44528.13,-0.7,Loss-making order
+ORD00528,2025-11-03,North,Electronics,10,15558.49,10826.45,60,62233.96,-46030.54,-0.72,Loss-making order
+ORD00306,2026-07-06,East,Electronics,8,15457.56,11341.19,60,49464.19,-41265.33,-0.85,Loss-making order
+ORD01142,2026-03-18,South,Furniture,16,7569.19,4883.1,60,48442.82,-29686.78,-0.5,Loss-making order
+ORD01163,2025-11-05,West,Grocery,104,376.94,295.67,15,33321.5,2571.82,10.29,Unusually high revenue
+ORD00758,2026-01-02,South,Furniture,10,7941.88,5263.7,60,31767.52,-20869.48,-0.81,Loss-making order
+ORD00540,2026-04-03,South,Electronics,3,15516.79,11779.45,60,18620.15,-16718.2,-1.16,Loss-making order
+ORD00891,2025-12-08,South,Electronics,3,13680.99,9644.89,60,16417.19,-12517.48,-1.19,Loss-making order
+ORD01185,2026-08-05,North,Furniture,5,7594.16,6025.13,60,15188.32,-14937.33,-1.12,Loss-making order
+ORD00245,2026-09-02,West,Clothing,17,1378.22,1091.3,60,9371.9,-9180.2,-0.46,Loss-making order
+ORD00166,2026-02-27,North,Grocery,14,360.74,273.44,60,2020.14,-1808.02,-0.62,Loss-making order
+ORD00377,2026-05-24,North,Clothing,3,1489.5,910.02,60,1787.4,-942.66,-1.18,Loss-making order
